@@ -1,0 +1,39 @@
+{
+  "_note": "USD per million tokens (input, output). Standard rates, no batch or cache discount. Check the provider's price page before quoting a cost publicly.",
+  "anthropic:claude-opus-5-5": [
+    4.0,
+    20.0
+  ],
+  "anthropic:claude-sonnet-5-5": [
+    2.0,
+    10.0
+  ],
+  "anthropic:claude-haiku-5-5": [
+    0.1,
+    0.5
+  ],
+  "anthropic:claude-fable-5-2": [
+    8.0,
+    40.0
+  ],
+  "local:mtplx-qwen38-27b-optimized-speed": [
+    0.0,
+    0.0
+  ],
+  "pi:openrouter/deepseek/deepseek-v4.1-flash-1017": [
+    0.02,
+    0.2
+  ],
+  "pi:openrouter/openai/gpt-6.1-terra": [
+    1.0,
+    5.0
+  ],
+  "openrouter:deepseek/deepseek-v4.1-flash-1017": [
+    0.02,
+    0.2
+  ],
+  "openrouter:openai/gpt-6.1-terra": [
+    1.0,
+    5.0
+  ]
+}

@@ -1,0 +1,5 @@
+# Install only the SDK for the provider you run.
+anthropic
+openai
+google-genai
+pytest
