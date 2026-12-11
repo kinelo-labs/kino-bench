@@ -4,8 +4,7 @@ AI models rank films head to head, the way people do on KinElo, and we check
 whether they agree with themselves. Every prompt and every answer is kept as a
 trace so anyone can re-score or re-run it.
 
-This folder is the prototype harness. It is written to move into its own public
-repository later without changes.
+Made by KinElo Labs. MIT licensed (see LICENSE).
 
 ## What a run asks
 
@@ -39,7 +38,7 @@ frozen pool; changing it means a new protocol version.
 ## Run it
 
 ```bash
-cd bench/kino-bench
+git clone https://github.com/kinelo-labs/kino-bench && cd kino-bench
 pip install -r requirements.txt   # or only the SDK you need
 python -m pytest -q tests         # mock models, no API calls
 
