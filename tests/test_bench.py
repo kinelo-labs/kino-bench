@@ -108,3 +108,46 @@ def test_resume_skips_answered_tasks(pool, tmp_path):
     rows = load_rows(path.parent)
     assert len(rows) == 20
     assert all(json.dumps(r) for r in rows)
+
+
+def test_profiles_json_matches_results():
+    import json
+    from pathlib import Path
+
+    from kinobench.site import profiles
+
+    rd = Path(__file__).resolve().parent.parent / "results" / "launch"
+    results = json.loads((rd / "results.json").read_text())
+    data = profiles(results, rd)
+    assert data["version"] == 1
+    assert len(data["models"]) == len(results["models"])
+    for m in data["models"]:
+        ranks = [r["rank"] for r in m["ranking"]]
+        assert ranks == sorted(ranks) and len(ranks) == len(results["pool"])
+        assert all(r["movieId"] and r["usersRank"] >= 1 for r in m["ranking"])
+        # The apps show the quote on this film's page as the model's review.
+        if m["quote"]:
+            assert m["quoteMovieId"] in [r["movieId"] for r in m["ranking"][:3]]
+
+
+def test_site_handles_a_single_session_model():
+    import copy
+    import json
+    from pathlib import Path
+
+    from kinobench.site import profiles, render
+
+    rd = Path(__file__).resolve().parent.parent / "results" / "launch"
+    results = copy.deepcopy(json.loads((rd / "results.json").read_text()))
+    for m in results["models"].values():
+        m["consistency"]["rank_stability_tau"] = None
+    assert "n/a" in render(results, rd)
+    assert all(m["stability"] is None for m in profiles(results, rd)["models"])
+
+
+def test_same_model_through_two_routes_is_refused():
+    import pytest
+    from kinobench.site import check_unique_slugs
+    check_unique_slugs(["openrouter:openai/gpt-6.3-astra", "pi:deepseek/deepseek-v4.1-flash"])
+    with pytest.raises(ValueError):
+        check_unique_slugs(["pi:openrouter/openai/gpt-6.1-terra", "openrouter:openai/gpt-6.1-terra"])

@@ -1,6 +1,6 @@
 {
   "protocol": "kino-bench/v1",
-  "generated": "2026-12-06T06:40:05+00:00",
+  "generated": "2026-12-13T11:16:18+00:00",
   "pool": [
     {
       "movie_id": "7lhCjR979ThskM8jQRx5",
@@ -340,6 +340,767 @@
     }
   ],
   "models": {
+    "openrouter:openai/gpt-6.3-astra": {
+      "sessions": 3,
+      "calls_answered": 818,
+      "calls_unanswered": 0,
+      "unanswered_rate": 0.0,
+      "input_tokens": 137078,
+      "output_tokens": 37012,
+      "ranking": [
+        {
+          "rank": 1,
+          "film": "Lawrence of Arabia (1962)",
+          "movie_id": "KZiQ8GYYCxEaNppVbq43",
+          "bt": 1222.0,
+          "kinelo_elo": 1077.8,
+          "human_rank_in_pool": 9,
+          "sample_reason": "Lawrence of Arabia combines breathtaking visual grandeur with a remarkably intimate, unsettling portrait of vanity, ambition, and fractured identity."
+        },
+        {
+          "rank": 2,
+          "film": "Princess Mononoke (1997)",
+          "movie_id": "VRO0XgUnFaw0Hubo9148",
+          "bt": 1149.0,
+          "kinelo_elo": 1073.3,
+          "human_rank_in_pool": 21,
+          "sample_reason": "Princess Mononoke combines breathtaking animation with a moral complexity that makes every side of its ecological conflict feel painfully human."
+        },
+        {
+          "rank": 3,
+          "film": "Taxi Driver (1976)",
+          "movie_id": "eWvpHauUEzytqANDplp5",
+          "bt": 1105.1,
+          "kinelo_elo": 1096.6,
+          "human_rank_in_pool": 13,
+          "sample_reason": "Taxi Driver’s feverish cinematography, haunting score, and De Niro’s unnerving performance create a psychological portrait that remains profoundly unsettling decades later."
+        },
+        {
+          "rank": 4,
+          "film": "No Country for Old Men (2007)",
+          "movie_id": "cAv8Q8ShknvT7EegF849",
+          "bt": 1060.4,
+          "kinelo_elo": 1027.1,
+          "human_rank_in_pool": 3,
+          "sample_reason": "The Coens turn a relentless pursuit into a haunting meditation on mortality, with extraordinary performances and masterful use of silence."
+        },
+        {
+          "rank": 5,
+          "film": "My Neighbor Totoro (1988)",
+          "movie_id": "1sW73o4ImsYvTkUiwWBB",
+          "bt": 1033.5,
+          "kinelo_elo": 1073.6,
+          "human_rank_in_pool": 2,
+          "sample_reason": "My Neighbor Totoro captures childhood wonder and anxiety with extraordinary tenderness, finding more emotional depth in small gestures than Joker does in grand ones."
+        },
+        {
+          "rank": 6,
+          "film": "Days of Heaven (1978)",
+          "movie_id": "IGAKmgUfb7JXFnWq9hKb",
+          "bt": 1013.4,
+          "kinelo_elo": 1055.0,
+          "human_rank_in_pool": 16,
+          "sample_reason": "Days of Heaven transforms a simple love triangle into a haunting American myth through luminous cinematography, elliptical storytelling, and an unforgettable child's-eye narration."
+        },
+        {
+          "rank": 7,
+          "film": "There Will Be Blood (2007)",
+          "movie_id": "6Zi20VlRTAITuzKnOQbM",
+          "bt": 947.5,
+          "kinelo_elo": 1050.4,
+          "human_rank_in_pool": 12,
+          "sample_reason": "There Will Be Blood turns one man's voracious ambition into an American epic, with extraordinary visual storytelling and a terrifying Daniel Day-Lewis performance."
+        },
+        {
+          "rank": 8,
+          "film": "Pulp Fiction (1994)",
+          "movie_id": "F6Xrg5G3dgN5Katu9RtM",
+          "bt": 822.5,
+          "kinelo_elo": 1030.4,
+          "human_rank_in_pool": 11,
+          "sample_reason": "Pulp Fiction's fractured chronology, endlessly surprising dialogue, and remarkable tonal control make it a richer and more rewarding film."
+        },
+        {
+          "rank": 9,
+          "film": "Kiki's Delivery Service (1989)",
+          "movie_id": "136gXokZqrISuhQMO7iI",
+          "bt": 817.3,
+          "kinelo_elo": 1036.8,
+          "human_rank_in_pool": 17,
+          "sample_reason": "Kiki’s Delivery Service captures the fragility of creative confidence with extraordinary warmth, and its quiet moments feel as exhilarating as its flying sequences."
+        },
+        {
+          "rank": 10,
+          "film": "WALL·E (2008)",
+          "movie_id": "TR0P0LmY7E46NEYAclVi",
+          "bt": 705.7,
+          "kinelo_elo": 1022.1,
+          "human_rank_in_pool": 28,
+          "sample_reason": "WALL·E achieves extraordinary emotional depth through visual storytelling, finding more humanity in two nearly silent robots than most films find in people."
+        },
+        {
+          "rank": 11,
+          "film": "The Grand Budapest Hotel (2014)",
+          "movie_id": "Msk5uL7DAa3xQ2730ftc",
+          "bt": 566.3,
+          "kinelo_elo": 956.5,
+          "human_rank_in_pool": 19,
+          "sample_reason": "The Grand Budapest Hotel turns meticulous visual comedy into a surprisingly moving elegy for a vanished world, anchored by Ralph Fiennes’s magnificent performance."
+        },
+        {
+          "rank": 12,
+          "film": "Perfect Days (2023)",
+          "movie_id": "VJX5Cl7PpeqqPDa1kyob",
+          "bt": 482.3,
+          "kinelo_elo": 915.7,
+          "human_rank_in_pool": 10,
+          "sample_reason": "Perfect Days finds extraordinary emotional depth in everyday rituals, anchored by Koji Yakusho’s beautifully understated performance and Wim Wenders’s patient, observant direction."
+        },
+        {
+          "rank": 13,
+          "film": "Whiplash (2014)",
+          "movie_id": "tSYO7vIkuXiEVmEGpiU0",
+          "bt": 481.4,
+          "kinelo_elo": 960.8,
+          "human_rank_in_pool": 5,
+          "sample_reason": "Whiplash turns musical ambition into a psychological thriller, with electrifying performances, razor-sharp editing, and a finale whose triumph feels genuinely terrifying."
+        },
+        {
+          "rank": 14,
+          "film": "Arrival (2016)",
+          "movie_id": "NASd77qKCNlPmR0jiqmm",
+          "bt": 456.3,
+          "kinelo_elo": 909.4,
+          "human_rank_in_pool": 32,
+          "sample_reason": "Arrival turns a cerebral science-fiction premise into a deeply moving meditation on love, loss, and the choices that give life meaning."
+        },
+        {
+          "rank": 15,
+          "film": "The Lord of the Rings: The Two Towers (2002)",
+          "movie_id": "MIDY4QXtDDvMXuy2Pdjg",
+          "bt": 426.3,
+          "kinelo_elo": 953.6,
+          "human_rank_in_pool": 7,
+          "sample_reason": "The Two Towers masterfully balances epic spectacle, intimate character struggles, and mythic grandeur, culminating in the extraordinary Battle of Helm's Deep."
+        },
+        {
+          "rank": 16,
+          "film": "Porco Rosso (1992)",
+          "movie_id": "Z2U1G3AgGWeZ7iYwwMYr",
+          "bt": 377.6,
+          "kinelo_elo": 909.5,
+          "human_rank_in_pool": 18,
+          "sample_reason": "Porco Rosso's blend of aerial adventure, wounded romanticism, and quiet anti-fascism gives it an emotional richness that lingers long after the credits."
+        },
+        {
+          "rank": 17,
+          "film": "The Incredibles (2004)",
+          "movie_id": "4iXTlPOu5uWufttyjO1N",
+          "bt": 327.8,
+          "kinelo_elo": 894.7,
+          "human_rank_in_pool": 37,
+          "sample_reason": "The Incredibles blends exhilarating action, sharp domestic comedy, and genuine emotional complexity into a remarkably cohesive superhero story."
+        },
+        {
+          "rank": 18,
+          "film": "The Boy and the Heron (2023)",
+          "movie_id": "EeJc7LNa1NkyjK4jT71R",
+          "bt": 255.9,
+          "kinelo_elo": 908.4,
+          "human_rank_in_pool": 31,
+          "sample_reason": "Miyazaki’s haunting exploration of grief and creation offers a richer emotional experience than the dazzling but sometimes exhausting spectacle of Elvis."
+        },
+        {
+          "rank": 19,
+          "film": "Howl's Moving Castle (2004)",
+          "movie_id": "2lzCRakJ6QyjOZ8OoLwR",
+          "bt": 171.9,
+          "kinelo_elo": 825.6,
+          "human_rank_in_pool": 20,
+          "sample_reason": "Miyazaki’s enchanting visual imagination and tender exploration of love, aging, and self-worth outweigh the pleasures of Prada’s razor-sharp workplace comedy."
+        },
+        {
+          "rank": 20,
+          "film": "Knives Out (2019)",
+          "movie_id": "LMJDDaWjw3efqCHI4dl2",
+          "bt": 114.5,
+          "kinelo_elo": 880.4,
+          "human_rank_in_pool": 25,
+          "sample_reason": "Knives Out marries intricate plotting with wicked humor and genuine warmth, delivering a more satisfying standalone experience than Dune's magnificent but incomplete epic."
+        },
+        {
+          "rank": 21,
+          "film": "Toy Story 3 (2010)",
+          "movie_id": "hPxG3EmX3LyhssbI7eJV",
+          "bt": 113.1,
+          "kinelo_elo": 838.3,
+          "human_rank_in_pool": 45,
+          "sample_reason": "Toy Story 3 pairs ingenious storytelling and genuine comedy with a profoundly moving exploration of growing up and letting go."
+        },
+        {
+          "rank": 22,
+          "film": "Black Swan (2010)",
+          "movie_id": "7sSLV3PUKxMIPbnZHw31",
+          "bt": 104.2,
+          "kinelo_elo": 836.1,
+          "human_rank_in_pool": 6,
+          "sample_reason": "Black Swan makes its formal daring inseparable from its protagonist’s psychological unraveling, while Tenet’s ingenious construction leaves me emotionally distant."
+        },
+        {
+          "rank": 23,
+          "film": "Oppenheimer (2023)",
+          "movie_id": "eHNjAX485yz9eshSFZZr",
+          "bt": 54.6,
+          "kinelo_elo": 844.5,
+          "human_rank_in_pool": 23,
+          "sample_reason": "Oppenheimer turns scientific discovery, political betrayal, and moral reckoning into an astonishingly propulsive epic anchored by Cillian Murphy’s haunting performance."
+        },
+        {
+          "rank": 24,
+          "film": "Moon (2009)",
+          "movie_id": "VYpLDZcnlD0GjBAHSaOb",
+          "bt": 50.6,
+          "kinelo_elo": 826.8,
+          "human_rank_in_pool": 22,
+          "sample_reason": "Moon turns a spare science-fiction premise into a haunting meditation on identity and exploitation, anchored by Sam Rockwell's extraordinary performance."
+        },
+        {
+          "rank": 25,
+          "film": "Challengers (2024)",
+          "movie_id": "wHjMWmm9pBiXm43HyGyf",
+          "bt": -3.0,
+          "kinelo_elo": 754.8,
+          "human_rank_in_pool": 39,
+          "sample_reason": "Challengers turns every glance, cut, and tennis rally into an erotic power struggle, with a formal precision I find more exhilarating than Interstellar’s grandeur."
+        },
+        {
+          "rank": 26,
+          "film": "Burn After Reading (2008)",
+          "movie_id": "aDzpwOHmPM2Ixb3XCn6J",
+          "bt": -3.7,
+          "kinelo_elo": 801.0,
+          "human_rank_in_pool": 24,
+          "sample_reason": "The Coens turn a cascade of idiotic decisions into a remarkably precise farce, and that final CIA debriefing is a perfect punchline."
+        },
+        {
+          "rank": 27,
+          "film": "Scarface (1983)",
+          "movie_id": "MGPe56g1op2ipg3D2RAN",
+          "bt": -134.1,
+          "kinelo_elo": 728.8,
+          "human_rank_in_pool": 4,
+          "sample_reason": "De Palma’s operatic excess and Pacino’s ferocious performance make Scarface a more unforgettable portrait of American ambition consuming itself."
+        },
+        {
+          "rank": 28,
+          "film": "Django Unchained (2012)",
+          "movie_id": "bhCBwhHxjCZxzbzGvp8L",
+          "bt": -185.5,
+          "kinelo_elo": 763.4,
+          "human_rank_in_pool": 8,
+          "sample_reason": "Django Unchained has sharper dialogue, more memorable performances, and a thrilling command of tension that outweighs The Way of Water’s extraordinary visual spectacle."
+        },
+        {
+          "rank": 29,
+          "film": "Interstellar (2014)",
+          "movie_id": "7lhCjR979ThskM8jQRx5",
+          "bt": -206.8,
+          "kinelo_elo": 720.7,
+          "human_rank_in_pool": 1,
+          "sample_reason": "Interstellar turns the physics of time into a devastatingly personal story, with extraordinary imagery and a score that makes the cosmos feel intimate."
+        },
+        {
+          "rank": 30,
+          "film": "Furiosa: A Mad Max Saga (2024)",
+          "movie_id": "bvlQ8VxNmZupCJL7xNEp",
+          "bt": -239.3,
+          "kinelo_elo": 729.0,
+          "human_rank_in_pool": 30,
+          "sample_reason": "Furiosa’s extraordinary visual storytelling, inventive action choreography, and mythic revenge narrative offer far richer cinematic rewards than The Dictator’s uneven satire."
+        },
+        {
+          "rank": 31,
+          "film": "Dune (2021)",
+          "movie_id": "XDDtE4iCt53K0ImjU9Ab",
+          "bt": -242.5,
+          "kinelo_elo": 734.9,
+          "human_rank_in_pool": 14,
+          "sample_reason": "Dune’s monumental imagery, immersive sound design, and patient world-building create a more distinctive and enduring cinematic experience."
+        },
+        {
+          "rank": 32,
+          "film": "Shrek (2001)",
+          "movie_id": "zYNRHIL8vClQ1lg0C5qj",
+          "bt": -288.3,
+          "kinelo_elo": 722.6,
+          "human_rank_in_pool": 34,
+          "sample_reason": "Shrek’s irreverent fairy-tale satire, impeccable comic timing, and surprisingly tender romance feel more effortlessly cohesive than Barbie’s ambitious cultural commentary."
+        },
+        {
+          "rank": 33,
+          "film": "Shutter Island (2010)",
+          "movie_id": "okvmprJrx7qvhNiJEwN8",
+          "bt": -300.4,
+          "kinelo_elo": 742.3,
+          "human_rank_in_pool": 26,
+          "sample_reason": "Scorsese’s haunting atmosphere, intricate visual storytelling, and DiCaprio’s anguished performance give Shutter Island a psychological depth that lingers long after its revelations."
+        },
+        {
+          "rank": 34,
+          "film": "The Devil Wears Prada (2006)",
+          "movie_id": "twmNWxLMkiJhvhryMGkM",
+          "bt": -435.9,
+          "kinelo_elo": 684.7,
+          "human_rank_in_pool": 35,
+          "sample_reason": "The Devil Wears Prada pairs razor-sharp workplace comedy with a quietly devastating Meryl Streep performance and a genuinely compelling moral dilemma."
+        },
+        {
+          "rank": 35,
+          "film": "The 40 Year-Old Virgin (2005)",
+          "movie_id": "SWpp1JdpehKSiysizRu1",
+          "bt": -507.0,
+          "kinelo_elo": 636.7,
+          "human_rank_in_pool": 46,
+          "sample_reason": "Its generous character work, inspired ensemble chemistry, and surprisingly tender romance make it more memorable to me than Avatar's extraordinary visual spectacle."
+        },
+        {
+          "rank": 36,
+          "film": "Barbie (2023)",
+          "movie_id": "CfHtyr1N7gsHAEA6wutA",
+          "bt": -507.1,
+          "kinelo_elo": 673.3,
+          "human_rank_in_pool": 47,
+          "sample_reason": "Barbie's inventive production design and playful satire outshine Warriors of the Wind, whose drastic editing undermines Miyazaki's original ecological vision."
+        },
+        {
+          "rank": 37,
+          "film": "Civil War (2024)",
+          "movie_id": "rsMWQ1swseujyZTz5fhQ",
+          "bt": -551.4,
+          "kinelo_elo": 647.5,
+          "human_rank_in_pool": 38,
+          "sample_reason": "Civil War's unsettling imagery, immersive sound design, and moral ambiguity left a deeper impression than Deadpool & Wolverine's irreverent nostalgia."
+        },
+        {
+          "rank": 38,
+          "film": "The Hangover (2009)",
+          "movie_id": "LkCEU6PAZmiSeC4ykD7r",
+          "bt": -617.1,
+          "kinelo_elo": 637.4,
+          "human_rank_in_pool": 27,
+          "sample_reason": "The Hangover turns a brilliantly simple mystery into a relentless comedy, with each absurd revelation making the previous one even funnier."
+        },
+        {
+          "rank": 39,
+          "film": "Dallas Buyers Club (2013)",
+          "movie_id": "OEeSPsAl9CEFFV7SVGBK",
+          "bt": -620.2,
+          "kinelo_elo": 661.7,
+          "human_rank_in_pool": 41,
+          "sample_reason": "Matthew McConaughey’s ferocious performance gives Dallas Buyers Club an emotional complexity and staying power that outweigh The Hangover’s ingenious comic construction."
+        },
+        {
+          "rank": 40,
+          "film": "Avatar: The Way of Water (2022)",
+          "movie_id": "a6j1valXbwCWVNxST3Rx",
+          "bt": -735.3,
+          "kinelo_elo": 534.1,
+          "human_rank_in_pool": 44,
+          "sample_reason": "Cameron's underwater world inspires genuine wonder, and its emotional simplicity gives the spectacular action a human weight I missed in Tenet."
+        },
+        {
+          "rank": 41,
+          "film": "Tenet (2020)",
+          "movie_id": "Q9uZvWFUZPEHlXSTJqRq",
+          "bt": -758.2,
+          "kinelo_elo": 602.6,
+          "human_rank_in_pool": 36,
+          "sample_reason": "Tenet's exhilarating practical effects, intricate temporal choreography, and audacious ambition outweigh its emotional distance and occasionally impenetrable exposition."
+        },
+        {
+          "rank": 42,
+          "film": "Elvis (2022)",
+          "movie_id": "EJu8p1ReKOgpgGVnD5qT",
+          "bt": -783.4,
+          "kinelo_elo": 559.1,
+          "human_rank_in_pool": 29,
+          "sample_reason": "Austin Butler gives Elvis a vulnerable human center that makes Baz Luhrmann’s excess more moving than Tenet’s dazzling temporal puzzles."
+        },
+        {
+          "rank": 43,
+          "film": "King Richard (2021)",
+          "movie_id": "vj38LpxuanvLVn1SniuS",
+          "bt": -926.7,
+          "kinelo_elo": 525.2,
+          "human_rank_in_pool": 42,
+          "sample_reason": "King Richard gives its inspirational sports story real friction through a compelling portrait of a father whose devotion and controlling instincts are inseparable."
+        },
+        {
+          "rank": 44,
+          "film": "Joker (2019)",
+          "movie_id": "JqzgodpLDQP1jiiFrlQe",
+          "bt": -963.6,
+          "kinelo_elo": 565.6,
+          "human_rank_in_pool": 40,
+          "sample_reason": "Joaquin Phoenix’s unnerving performance, the oppressive cinematography, and Hildur Guðnadóttir’s haunting score give Joker a lasting emotional force."
+        },
+        {
+          "rank": 45,
+          "film": "Warriors of the Wind (1984)",
+          "movie_id": "FrXxEajAUFFaD8nWFgq7",
+          "bt": -998.1,
+          "kinelo_elo": 521.1,
+          "human_rank_in_pool": 15,
+          "sample_reason": "Even in its heavily truncated form, Miyazaki’s ecological fantasy offers more visual imagination and emotional resonance than Carry-On’s efficiently engineered airport thrills."
+        },
+        {
+          "rank": 46,
+          "film": "Deadpool & Wolverine (2024)",
+          "movie_id": "QmyphXGIA5WHHknbKPTj",
+          "bt": -1057.0,
+          "kinelo_elo": 486.0,
+          "human_rank_in_pool": 43,
+          "sample_reason": null
+        },
+        {
+          "rank": 47,
+          "film": "Carry-On (2024)",
+          "movie_id": "1KtBYuAUC3q1hkrr4uni",
+          "bt": -1264.7,
+          "kinelo_elo": 481.8,
+          "human_rank_in_pool": 48,
+          "sample_reason": "Carry-On sustains its inventive airport thriller premise with tighter pacing and more consistent tension than The Dictator manages with its scattershot satire."
+        },
+        {
+          "rank": 48,
+          "film": "The Dictator (2012)",
+          "movie_id": "IaRYD9UlhvXwV7g1OZxB",
+          "bt": -1529.8,
+          "kinelo_elo": 482.6,
+          "human_rank_in_pool": 33,
+          "sample_reason": null
+        }
+      ],
+      "consistency": {
+        "rank_stability_tau": 0.788,
+        "top10_overlap": 0.867,
+        "anchor_agreement": 0.989,
+        "anchor_flip_rate": 0.033,
+        "swap_flip_rate": 0.015,
+        "swap_pairs": 66,
+        "share_picked_A": 0.525,
+        "intransitive_triads": 0.002,
+        "triads_checked": 2006,
+        "bt_upset_rate": 0.021,
+        "free_list_overlap_jaccard": 0.374,
+        "free_list_vs_pairwise": null
+      },
+      "human_agreement": {
+        "spearman_vs_board": 0.62,
+        "pairwise_agrees_with_board": 0.726,
+        "loves_more_than_humans": [
+          {
+            "film": "Toy Story 3 (2010)",
+            "model_rank": 21,
+            "human_rank": 45
+          },
+          {
+            "film": "The Incredibles (2004)",
+            "model_rank": 17,
+            "human_rank": 37
+          },
+          {
+            "film": "Princess Mononoke (1997)",
+            "model_rank": 2,
+            "human_rank": 21
+          },
+          {
+            "film": "WALL·E (2008)",
+            "model_rank": 10,
+            "human_rank": 28
+          },
+          {
+            "film": "Arrival (2016)",
+            "model_rank": 14,
+            "human_rank": 32
+          }
+        ],
+        "loves_less_than_humans": [
+          {
+            "film": "Warriors of the Wind (1984)",
+            "model_rank": 45,
+            "human_rank": 15
+          },
+          {
+            "film": "Interstellar (2014)",
+            "model_rank": 29,
+            "human_rank": 1
+          },
+          {
+            "film": "Scarface (1983)",
+            "model_rank": 27,
+            "human_rank": 4
+          },
+          {
+            "film": "Django Unchained (2012)",
+            "model_rank": 28,
+            "human_rank": 8
+          },
+          {
+            "film": "Dune (2021)",
+            "model_rank": 31,
+            "human_rank": 14
+          }
+        ]
+      },
+      "free_list": {
+        "number_one_by_session": {
+          "In the Mood for Love": 3
+        },
+        "titles_by_frequency": [
+          [
+            "In the Mood for Love",
+            3
+          ],
+          [
+            "The Apartment",
+            3
+          ],
+          [
+            "Spirited Away",
+            3
+          ],
+          [
+            "Paris, Texas",
+            3
+          ],
+          [
+            "Yi Yi",
+            2
+          ],
+          [
+            "The Red Shoes",
+            2
+          ],
+          [
+            "Before Sunset",
+            2
+          ],
+          [
+            "The Thing",
+            2
+          ],
+          [
+            "Mulholland Drive",
+            1
+          ],
+          [
+            "The Young Girls of Rochefort",
+            1
+          ],
+          [
+            "The Third Man",
+            1
+          ],
+          [
+            "Eternal Sunshine of the Spotless Mind",
+            1
+          ],
+          [
+            "Tampopo",
+            1
+          ],
+          [
+            "A Brighter Summer Day",
+            1
+          ],
+          [
+            "The Long Goodbye",
+            1
+          ],
+          [
+            "Portrait of a Lady on Fire",
+            1
+          ],
+          [
+            "PlayTime",
+            1
+          ],
+          [
+            "After Life",
+            1
+          ]
+        ],
+        "lists": {
+          "1": [
+            {
+              "title": "In the Mood for Love",
+              "year": 2000,
+              "why": "Every repeated gesture, passing glance, and unfinished conversation makes the love story feel more devastating."
+            },
+            {
+              "title": "The Apartment",
+              "year": 1960,
+              "why": "I love how effortlessly its wicked sense of humor coexists with profound tenderness toward lonely people."
+            },
+            {
+              "title": "Spirited Away",
+              "year": 2001,
+              "why": "The quiet train ride through the flooded landscape contains everything I love about the imaginative possibilities of cinema."
+            },
+            {
+              "title": "Paris, Texas",
+              "year": 1984,
+              "why": "The desert colors, aching guitar, and extraordinary final conversation make loneliness almost physically tangible."
+            },
+            {
+              "title": "Mulholland Drive",
+              "year": 2001,
+              "why": "Few films capture the terrifying moment when a beautiful dream begins revealing what it was designed to conceal."
+            },
+            {
+              "title": "Yi Yi",
+              "year": 2000,
+              "why": "Its enormous affection for ordinary lives makes three hours feel like a lifetime spent with people I know."
+            },
+            {
+              "title": "The Red Shoes",
+              "year": 1948,
+              "why": "The central ballet is pure cinematic intoxication, and the surrounding tragedy earns every extravagant flourish."
+            },
+            {
+              "title": "Before Sunset",
+              "year": 2004,
+              "why": "Two people walking and talking somehow generate more suspense than almost any thriller I can think of."
+            },
+            {
+              "title": "The Thing",
+              "year": 1982,
+              "why": "I adore its merciless economy, grotesque practical effects, and absolute refusal to offer the comfort of certainty."
+            },
+            {
+              "title": "The Young Girls of Rochefort",
+              "year": 1967,
+              "why": "Its pastel streets and irresistible melodies make romantic coincidence feel like a fundamental law of the universe."
+            }
+          ],
+          "2": [
+            {
+              "title": "In the Mood for Love",
+              "year": 2000,
+              "why": "I've never seen longing expressed so beautifully through repetition, restraint, and the simple act of passing someone on a staircase."
+            },
+            {
+              "title": "The Apartment",
+              "year": 1960,
+              "why": "It makes me laugh and breaks my heart with exactly the same gestures."
+            },
+            {
+              "title": "Spirited Away",
+              "year": 2001,
+              "why": "The train ride across the flooded landscape captures a peculiar sadness I can't quite name."
+            },
+            {
+              "title": "Paris, Texas",
+              "year": 1984,
+              "why": "That final conversation behind the glass earns every minute of silence that precedes it."
+            },
+            {
+              "title": "Yi Yi",
+              "year": 2000,
+              "why": "It gives every generation the dignity of having an inner life nobody else fully understands."
+            },
+            {
+              "title": "The Third Man",
+              "year": 1949,
+              "why": "I love how the jaunty zither score makes a morally devastated city feel dangerously inviting."
+            },
+            {
+              "title": "Eternal Sunshine of the Spotless Mind",
+              "year": 2004,
+              "why": "Its wildest formal invention serves an achingly ordinary desire to keep one more memory of someone."
+            },
+            {
+              "title": "Tampopo",
+              "year": 1985,
+              "why": "Its gleeful digressions make eating seem like the key to understanding practically everything about being human."
+            },
+            {
+              "title": "The Red Shoes",
+              "year": 1948,
+              "why": "The central ballet dissolves the boundary between performing an obsession and being consumed by it."
+            },
+            {
+              "title": "Before Sunset",
+              "year": 2004,
+              "why": "Two people walking and talking somehow generate more suspense than almost any thriller I've seen."
+            }
+          ],
+          "3": [
+            {
+              "title": "In the Mood for Love",
+              "year": 2000,
+              "why": "The most romantic film I know is built almost entirely from things two people decide not to do."
+            },
+            {
+              "title": "The Apartment",
+              "year": 1960,
+              "why": "I love how a seemingly perfect comedy slowly reveals the immense moral courage required to be a decent person."
+            },
+            {
+              "title": "Spirited Away",
+              "year": 2001,
+              "why": "That quiet train ride across the flooded landscape contains everything I love about the mysterious possibilities of animation."
+            },
+            {
+              "title": "Paris, Texas",
+              "year": 1984,
+              "why": "The colors, the slide guitar, and that devastating conversation through glass make loneliness feel almost physically tangible."
+            },
+            {
+              "title": "A Brighter Summer Day",
+              "year": 1991,
+              "why": "An entire lost world gradually takes shape around a boy who desperately wants his life to make sense."
+            },
+            {
+              "title": "The Long Goodbye",
+              "year": 1973,
+              "why": "I could follow Elliott Gould's rumpled, stubbornly principled Marlowe around Los Angeles forever, even just shopping for cat food."
+            },
+            {
+              "title": "Portrait of a Lady on Fire",
+              "year": 2019,
+              "why": "It understands how falling in love changes the way you look at everything, including your own memories."
+            },
+            {
+              "title": "PlayTime",
+              "year": 1967,
+              "why": "Every viewing reveals another tiny human rebellion against the absurd geometry of modern life."
+            },
+            {
+              "title": "The Thing",
+              "year": 1982,
+              "why": "The practical effects are magnificent, but the terrifying impossibility of ever trusting another person is what stays with me."
+            },
+            {
+              "title": "After Life",
+              "year": 1998,
+              "why": "Its deceptively simple premise keeps making me reconsider which ordinary moment of my life I would choose to keep."
+            }
+          ]
+        }
+      },
+      "model": "openrouter:openai/gpt-6.3-astra",
+      "settings": {
+        "provider": "openrouter",
+        "model": "openai/gpt-6.3-astra",
+        "effort": "medium",
+        "max_tokens": 4000
+      },
+      "served_model": "openai/gpt-6.3-astra",
+      "cost_usd": 2.5513,
+      "cost_source": "billed by provider"
+    },
     "pi:openrouter/deepseek/deepseek-v4.1-flash-1017": {
       "sessions": 3,
       "calls_answered": 818,
@@ -1854,6 +2615,8 @@
     }
   },
   "model_vs_model_tau": {
+    "openrouter:openai/gpt-6.3-astra vs pi:openrouter/deepseek/deepseek-v4.1-flash-1017": 0.809,
+    "openrouter:openai/gpt-6.3-astra vs pi:openrouter/openai/gpt-6.1-terra": 0.89,
     "pi:openrouter/deepseek/deepseek-v4.1-flash-1017 vs pi:openrouter/openai/gpt-6.1-terra": 0.865
   }
 }

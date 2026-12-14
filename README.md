@@ -4,7 +4,10 @@ AI models rank films head to head, the way people do on KinElo, and we check
 whether they agree with themselves. Every prompt and every answer is kept as a
 trace so anyone can re-score or re-run it.
 
-Made by KinElo Labs. MIT licensed (see LICENSE).
+Made by KinElo Labs. MIT licensed (see LICENSE). Results are published at
+[kinelo.app/bench](https://www.kinelo.app/bench). This repository is mirrored from
+KinElo's main repository on every change, so issues are welcome but pull requests
+are applied by hand.
 
 ## What a run asks
 
@@ -64,6 +67,6 @@ per call: prompt, raw answer, parsed pick, tokens, latency), `results.json`,
 - Publish the traces with the results, untouched.
 - Say which settings each model ran with (`settings` in every trace line). Default
   settings for every model unless a run says otherwise.
-- Mark outputs as AI generated. Use model names as plain text, without provider
-  logos.
+- Mark outputs as AI generated. Show each model with its lab's own logo,
+  unchanged, and say KinElo is not affiliated with the labs.
 - Nothing here writes to KinElo. Bench runs never touch the human global board.

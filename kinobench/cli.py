@@ -46,6 +46,10 @@ def main(argv: list[str] | None = None) -> None:
     run.add_argument("--limit", type=int, default=None, help="only the first N tasks per session (smoke test)")
     run.add_argument("--out", type=Path, default=Path("runs/latest"))
 
+    site = sub.add_parser("site", help="render the kinelo.app/bench page")
+    site.add_argument("--results", type=Path, required=True)
+    site.add_argument("--out", type=Path, default=Path("../../website/bench.html"))
+
     rep = sub.add_parser("report")
     rep.add_argument("--out", type=Path, default=Path("runs/latest"))
 
@@ -68,6 +72,10 @@ def main(argv: list[str] | None = None) -> None:
             print(f"trace: {p}")
         report.build(a.out, pool)
         print(f"report: {a.out / 'summary.md'}")
+    elif a.cmd == "site":
+        from .site import build_site
+
+        print(build_site(a.results, a.out))
     elif a.cmd == "report":
         report.build(a.out, _pool())
         print((a.out / "summary.md").read_text())

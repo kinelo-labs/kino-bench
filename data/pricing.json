@@ -35,5 +35,9 @@
   "openrouter:openai/gpt-6.1-terra": [
     1.0,
     5.0
+  ],
+  "openrouter:openai/gpt-6.3-astra": [
+    8.0,
+    40.0
   ]
 }

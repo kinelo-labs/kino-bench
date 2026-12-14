@@ -1,0 +1,6 @@
+{
+  "_note": "Display names and lab for the public page and the app. `lab` names the mark in website/assets/labs/<lab>.svg and .png: the lab's own logo, unchanged.",
+  "pi:openrouter/deepseek/deepseek-v4.1-flash-1017": {"name": "DeepSeek V4.1 Flash", "maker": "DeepSeek", "via": "OpenRouter", "lab": "deepseek"},
+  "pi:openrouter/openai/gpt-6.1-terra": {"name": "GPT-6.1 Terra", "maker": "OpenAI", "via": "OpenRouter", "lab": "openai"},
+  "openrouter:openai/gpt-6.3-astra": {"name": "GPT-6.3 Astra", "maker": "OpenAI", "via": "OpenRouter", "lab": "openai"}
+}

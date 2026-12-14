@@ -120,18 +120,32 @@ class OpenRouterProvider(OpenAIProvider):
     key_env = "OPENROUTER_API_KEY"
 
     def complete(self, system: str, user: str) -> Reply:
+        extra_body = {"usage": {"include": True}} if self.name == "openrouter" else {}
+        if self.effort and self.name == "openrouter":
+            extra_body["reasoning"] = {"effort": self.effort}
         r = self.client.chat.completions.create(
             model=self.model,
             max_tokens=self.max_tokens,
             messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+            **({"extra_body": extra_body} if extra_body else {}),
         )
         u = r.usage
+        extra = {}
+        if self.name == "openrouter":
+            details = getattr(u, "completion_tokens_details", None)
+            extra = {
+                "cost_usd": getattr(u, "cost", None),
+                "thinking": self.effort,
+                "reasoning_tokens": getattr(details, "reasoning_tokens", None) if details else None,
+            }
+            extra = {k: v for k, v in extra.items() if v is not None}
         return Reply(
             text=r.choices[0].message.content or "",
             input_tokens=getattr(u, "prompt_tokens", 0) or 0,
             output_tokens=getattr(u, "completion_tokens", 0) or 0,
             stop_reason=r.choices[0].finish_reason,
             raw_model=r.model,
+            extra=extra,
         )
 
 
