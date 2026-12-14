@@ -1,6 +1,6 @@
 # Kino Bench results (kino-bench/v1)
 
-Generated 2026-12-13T11:16:18+00:00.
+Generated 2026-12-14T10:54:31+00:00.
 
 | Model | #1 free pick | Pairwise #1 | Agrees with KinElo humans (Spearman) | Session stability (tau) | Flips when A/B swapped | Picks A | Intransitive triads | Cost |
 |---|---|---|---|---|---|---|---|---|

@@ -3,12 +3,18 @@ import random
 
 import pytest
 
-from kinobench import protocol, report
-from kinobench.metrics import kendall_tau, load_rows, score_model, spearman
+from kinobench import metrics, protocol, report
+from kinobench.metrics import agreement_interval, kendall_tau, load_rows, score_model, spearman
 from kinobench.pool import build_pool, load_board
 from kinobench.providers import make_provider
 from kinobench.ratings import bradley_terry, expected_score, kinelo_elo, ranking
 from kinobench.runner import run_session
+
+
+@pytest.fixture(autouse=True)
+def quick_bootstrap(monkeypatch):
+    """Published results use 500 replicates; tests only need the code path."""
+    monkeypatch.setattr(metrics, "BOOTSTRAP_REPS", 20)
 
 
 @pytest.fixture(scope="module")
@@ -72,6 +78,26 @@ def test_bradley_terry_recovers_order():
         p = 1 / (1 + 10 ** ((true[y] - true[x]) / 2))
         games.append((x, y) if rng.random() < p else (y, x))
     assert ranking(bradley_terry(games, true)) == list("abcdef")
+
+
+def test_agreement_interval_brackets_the_estimate():
+    rng = random.Random(2)
+    ids = list("abcdefgh")
+    human_rank = {c: i + 1 for i, c in enumerate(ids)}
+    games_by_seed = {}
+    for seed in (1, 2, 3):
+        games = []
+        for _ in range(200):
+            x, y = rng.sample(ids, 2)
+            p = 1 / (1 + 10 ** ((human_rank[x] - human_rank[y]) / 4))
+            games.append((x, y) if rng.random() < p else (y, x))
+        games_by_seed[seed] = games
+    bt = bradley_terry([g for s in (1, 2, 3) for g in games_by_seed[s]], ids)
+    rho = spearman([bt[i] for i in ids], [-human_rank[i] for i in ids])
+    lo, hi = agreement_interval(games_by_seed, ids, human_rank, reps=200)
+    assert lo <= rho <= hi <= 1
+    # Same seed, same interval: published numbers can be reproduced exactly.
+    assert agreement_interval(games_by_seed, ids, human_rank, reps=200) == [lo, hi]
 
 
 def test_rank_stats():
@@ -151,3 +177,22 @@ def test_same_model_through_two_routes_is_refused():
     check_unique_slugs(["openrouter:openai/gpt-6.3-astra", "pi:deepseek/deepseek-v4.1-flash"])
     with pytest.raises(ValueError):
         check_unique_slugs(["pi:openrouter/openai/gpt-6.1-terra", "openrouter:openai/gpt-6.1-terra"])
+
+
+def test_methods_page_shows_the_real_prompts_runs_and_intervals():
+    import json
+    from pathlib import Path
+
+    from kinobench.site import render, render_methods
+
+    rd = Path(__file__).resolve().parent.parent / "results" / "launch"
+    results = json.loads((rd / "results.json").read_text())
+    page = render_methods(results, rd)
+    assert "Reply with JSON only" in page and protocol.PROTOCOL_VERSION in page
+    assert all(spec in page for spec in results["models"])
+    assert "@misc{kinobench" in page and "/tree/main/results/launch" in page
+    # Every model's agreement interval reaches the bench page.
+    bench = render(results, rd)
+    for m in results["models"].values():
+        lo, hi = m["human_agreement"]["spearman_ci95"]
+        assert f"{lo:.2f} to {hi:.2f}" in bench

@@ -1,6 +1,6 @@
 {
   "protocol": "kino-bench/v1",
-  "generated": "2026-12-13T11:16:18+00:00",
+  "generated": "2026-12-14T10:54:31+00:00",
   "pool": [
     {
       "movie_id": "7lhCjR979ThskM8jQRx5",
@@ -797,6 +797,10 @@
       },
       "human_agreement": {
         "spearman_vs_board": 0.62,
+        "spearman_ci95": [
+          0.59,
+          0.641
+        ],
         "pairwise_agrees_with_board": 0.726,
         "loves_more_than_humans": [
           {
@@ -1558,6 +1562,10 @@
       },
       "human_agreement": {
         "spearman_vs_board": 0.615,
+        "spearman_ci95": [
+          0.588,
+          0.65
+        ],
         "pairwise_agrees_with_board": 0.735,
         "loves_more_than_humans": [
           {
@@ -2324,6 +2332,10 @@
       },
       "human_agreement": {
         "spearman_vs_board": 0.624,
+        "spearman_ci95": [
+          0.595,
+          0.652
+        ],
         "pairwise_agrees_with_board": 0.734,
         "loves_more_than_humans": [
           {

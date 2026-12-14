@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import itertools
 import json
+import random
 import re
 import unicodedata
 from collections import Counter, defaultdict
@@ -65,6 +66,42 @@ def spearman(xs: list[float], ys: list[float]) -> float:
     num = sum((a - mx) * (b - my) for a, b in zip(rx, ry))
     den = (sum((a - mx) ** 2 for a in rx) * sum((b - my) ** 2 for b in ry)) ** 0.5
     return num / den if den else 0.0
+
+
+BOOTSTRAP_REPS = 500
+BOOTSTRAP_SEED = 20261214
+
+
+def _percentile(values: list[float], q: float) -> float:
+    v = sorted(values)
+    k = (len(v) - 1) * q
+    lo, hi = int(k), min(int(k) + 1, len(v) - 1)
+    return v[lo] + (v[hi] - v[lo]) * (k - lo)
+
+
+def agreement_interval(
+    games_by_seed: dict[int, list[tuple[str, str]]],
+    ids: list[str],
+    human_rank: dict[str, int],
+    reps: int | None = None,
+    seed: int = BOOTSTRAP_SEED,
+) -> list[float]:
+    """95% bootstrap interval for the agreement with KinElo users. Each replicate
+    resamples every session's answers with replacement (sessions kept apart), refits
+    Bradley-Terry and recomputes Spearman. It covers how much the model's answers vary,
+    not the choice of the 48 films."""
+    reps = reps or BOOTSTRAP_REPS
+    rng = random.Random(seed)
+    sessions = [g for _, g in sorted(games_by_seed.items()) if g]
+    target = [-human_rank[i] for i in ids]
+    rhos = []
+    for _ in range(reps):
+        games = []
+        for session in sessions:
+            games += [session[rng.randrange(len(session))] for _ in session]
+        bt = bradley_terry(games, ids)
+        rhos.append(spearman([bt[i] for i in ids], target))
+    return [round(_percentile(rhos, 0.025), 3), round(_percentile(rhos, 0.975), 3)]
 
 
 def norm_title(t: str) -> str:
@@ -208,6 +245,7 @@ def score_model(rows: list[dict], pool: list[Film]) -> dict:
         },
         "human_agreement": {
             "spearman_vs_board": round(rho, 3),
+            "spearman_ci95": agreement_interval(games_by_seed, ids, {i: by_id[i].human_rank for i in ids}),
             "pairwise_agrees_with_board": round(human_pairwise, 3),
             "loves_more_than_humans": loves_more,
             "loves_less_than_humans": loves_less,
